@@ -1,0 +1,22 @@
+{
+  "name": "devboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Agregador de ofertas tech: ingesta multi-fuente, deduplicación, búsqueda full-text con FTS5 y alertas guardadas.",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node scripts/seed.js",
+    "test": "node --test \"tests/**/*.test.js\""
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "zod": "^3.24.1"
+  }
+}
